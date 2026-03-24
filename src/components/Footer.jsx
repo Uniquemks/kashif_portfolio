@@ -24,10 +24,10 @@ const Footer = () => {
                 <div className="footer-section social">
                     <h4>Connect</h4>
                     <div className="social-icons">
-                        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <a href="https://github.com/Uniquemks" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                             GitHub
                         </a>
-                        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/mohammad-kashif-41819a260/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                             LinkedIn
                         </a>
                         <a href="mailto:your.email@example.com" aria-label="Email">
